@@ -1,0 +1,2 @@
+# CityScopeAI
+Gen AI Hackthon
